@@ -1,0 +1,20 @@
+{
+  "name": "lovia",
+  "package": "lovia",
+  "version": "1.0.0",
+  "title": "مكتبة lovia — مكتبة lovia للغة APL للغة APL",
+  "description": "مكتبة lovia للغة APL. كلمات عربية للغة APL تلف حزمة lovia.",
+  "entry": "lovia_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "lovia"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "lovia"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-lovia"
+}
